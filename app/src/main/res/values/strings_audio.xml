@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same order as AudioState -->
+    <string-array name="audio_states">
+        <item>🟢 كلام طبيعي</item>
+        <item>🟡 ضوضاء</item>
+        <item>🟣 همس</item>
+        <item>🔴 صريخ</item>
+        <item>🔵 كلام خافت</item>
+        <item>🎵 موسيقى</item>
+        <item>💥 مؤثرات سينمائية</item>
+        <item>🗣️ أصوات متداخلة</item>
+        <item>⚪ صمت</item>
+        <item>🟠 صوت مشوه</item>
+    </string-array>
+    <string name="audio_state_format">%1$s · ثقة الكلام %2$d%%</string>
+    <string name="audio_controls">التحكم اليدوي بالصوت</string>
+    <string name="audio_auto">المعالجة التلقائية الذكية</string>
+    <string name="audio_gain">مستوى الصوت: %1$d dB</string>
+    <string name="audio_noise">تقليل الضوضاء: %1$d</string>
+    <string name="audio_clarity">وضوح الحوار: %1$d</string>
+</resources>
